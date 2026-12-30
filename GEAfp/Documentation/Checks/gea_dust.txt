@@ -1,0 +1,112 @@
+Fountain enabled=1 gpu=0 boundsMode=0 limit=0 
+Constants.Fountain.AddVelocity.Additional Yaw / Pitch / Roll 0.0 0.0 0.0 
+Constants.Fountain.AddVelocity.Cone Angle 32.0 
+Constants.Fountain.AddVelocity.Cone Axis 0.0 0.0 1.0 
+Constants.Fountain.AddVelocity.Distribution Along Cone Axis 0.25 
+Constants.Fountain.AddVelocity.Inner Cone Angle 0.0 
+Constants.Fountain.AddVelocity.Random Seed 0.0 
+Constants.Fountain.AddVelocity.Rotation Angle 0.0 
+Constants.Fountain.AddVelocity.Rotation Axis 1.0 0.0 0.0 
+Constants.Fountain.AddVelocity.Rotation Matrix 1.0 0.0 0.0 0.0 
+Constants.Fountain.AddVelocity.Rotation Quaternion 0.0 0.0 0.0 1.0 
+Constants.Fountain.AddVelocity.Speed Falloff From Cone Axis 0.5 
+Constants.Fountain.AddVelocity.Velocity 0.0 0.0 50.0 
+Constants.Fountain.AddVelocity.Velocity Speed Scale 1.0 
+Constants.Fountain.AddVelocity.Yaw / Pitch / Roll 0.0 0.0 0.0 
+Constants.Fountain.CurlNoiseForce.Bias Noise Field 0.0 0.0 0.0 
+Constants.Fountain.CurlNoiseForce.Curl Noise Cone Mask Angle 45.0 
+Constants.Fountain.CurlNoiseForce.Curl Noise Cone Mask Falloff Angle 45.0 
+Constants.Fountain.CurlNoiseForce.Noise Frequency 0.8392 
+Constants.Fountain.CurlNoiseForce.Noise Strength 22.289438 
+Constants.Fountain.CurlNoiseForce.Pan Noise Field 1.0 1.0 1.0 
+Constants.Fountain.CurlNoiseForce.Random Seed 0.0 
+Constants.Fountain.CurlNoiseForce.Randomization Vector 0.65 0.125 0.37 
+Constants.Fountain.Drag.Drag 0.0 
+Constants.Fountain.Drag.Rotational Drag 1.0 
+Constants.Fountain.FloatFromCurve.Scale Curve 1.0 
+Constants.Fountain.GravityForce.Gravity 0.0 0.0 -85.634041 
+Constants.Fountain.InitializeParticle.Color 0.853125 0.784269 0.558975 1.0 
+Constants.Fountain.InitializeParticle.Lifetime Max 30.0 
+Constants.Fountain.InitializeParticle.Lifetime Min 20.0 
+Constants.Fountain.InitializeParticle.Mass Max 1.25 
+Constants.Fountain.InitializeParticle.Mass Min 0.75 
+Constants.Fountain.InitializeParticle.Position 0.0 0.0 0.0 
+Constants.Fountain.InitializeParticle.Position Offset 0.0 0.0 0.0 
+Constants.Fountain.InitializeParticle.Ribbon Width 5.0 
+Constants.Fountain.InitializeParticle.Sprite Rotation Angle Max 360.0 
+Constants.Fountain.InitializeParticle.Sprite Rotation Angle Min 0.0 
+Constants.Fountain.InitializeParticle.Sprite Size 2.0 2.0 
+Constants.Fountain.InitializeParticle.Sprite Size Max 0.5 0.5 
+Constants.Fountain.InitializeParticle.Sprite Size Min 0.2 0.2 
+Constants.Fountain.InitializeParticle.Uniform Sprite Size Max 1.0 
+Constants.Fountain.InitializeParticle.Uniform Sprite Size Min 0.2 
+Constants.Fountain.RandomRangeFloat.Maximum 10.0 
+Constants.Fountain.RandomRangeFloat.Minimum 0.0 
+Constants.Fountain.RandomRangeFloat.Random Seed 0.0 
+Constants.Fountain.ScaleColor.Scale RGB 1.0 1.0 1.0 
+Constants.Fountain.ScaleColor.Scale RGBA 1.0 1.0 1.0 1.0 
+Constants.Fountain.ScaleVelocity.Velocity Scale 1.0 1.0 1.0 
+Constants.Fountain.ShapeLocation.Additional Yaw / Pitch / Roll 0.0 0.0 0.0 
+Constants.Fountain.ShapeLocation.Apply Owner Scale 0.0 0.0 0.0 
+Constants.Fountain.ShapeLocation.Hemisphere Distribution 1.0 1.0 
+Constants.Fountain.ShapeLocation.Non Uniform Scale 1.0 1.0 1.0 
+Constants.Fountain.ShapeLocation.Random Seed 0.0 
+Constants.Fountain.ShapeLocation.Rotation Angle 0.0 
+Constants.Fountain.ShapeLocation.Rotation Axis 1.0 0.0 0.0 
+Constants.Fountain.ShapeLocation.Rotation Matrix 1.0 0.0 0.0 0.0 
+Constants.Fountain.ShapeLocation.Rotation Quaternion 0.0 0.0 0.0 1.0 
+Constants.Fountain.ShapeLocation.Spawn Group Mask 0.0 
+Constants.Fountain.ShapeLocation.Sphere Radius 4.392293 
+Constants.Fountain.ShapeLocation.Sphere Surface Distribution 0.0 
+Constants.Fountain.ShapeLocation.Yaw / Pitch / Roll 0.0 0.0 0.0 
+Constants.Fountain.ShapeLocation001.Additional Yaw / Pitch / Roll 0.0 0.0 0.0 
+Constants.Fountain.ShapeLocation001.Apply Owner Scale 0.0 0.0 0.0 
+Constants.Fountain.ShapeLocation001.Box Midpoint 0.5 0.5 0.5 
+Constants.Fountain.ShapeLocation001.Box Size 14212.666992 3380.554932 10283.834961 
+Constants.Fountain.ShapeLocation001.Hemisphere Distribution 1.0 1.0 
+Constants.Fountain.ShapeLocation001.Non Uniform Scale 1.0 1.0 1.0 
+Constants.Fountain.ShapeLocation001.Random Seed 0.0 
+Constants.Fountain.ShapeLocation001.Rotation Angle 0.0 
+Constants.Fountain.ShapeLocation001.Rotation Axis 1.0 0.0 0.0 
+Constants.Fountain.ShapeLocation001.Rotation Matrix 1.0 0.0 0.0 0.0 
+Constants.Fountain.ShapeLocation001.Rotation Quaternion 0.0 0.0 0.0 1.0 
+Constants.Fountain.ShapeLocation001.Spawn Group Mask 0.0 
+Constants.Fountain.ShapeLocation001.Sphere Radius 100.0 
+Constants.Fountain.ShapeLocation001.Sphere Surface Distribution 0.0 
+Constants.Fountain.ShapeLocation001.Surface Only Band Thickness 0.0 
+Constants.Fountain.ShapeLocation001.Yaw / Pitch / Roll 0.0 0.0 0.0 
+Constants.Fountain.SolveForcesAndVelocity.Acceleration Limit 9999.0 
+Constants.Fountain.SolveForcesAndVelocity.Manually Enable Rotational Solver 0.0 
+Constants.Fountain.SolveForcesAndVelocity.Mesh Orientation 0.0 0.0 0.0 1.0 
+Constants.Fountain.SolveForcesAndVelocity.Rotational Force 0.0 0.0 0.0 
+Constants.Fountain.SolveForcesAndVelocity.Rotational Velocity 0.0 0.0 0.0 
+Constants.Fountain.SolveForcesAndVelocity.Speed Limit 1000.0 
+Constants.Fountain.CurlNoiseForce.Bias Noise Field 0.0 0.0 0.0 
+Constants.Fountain.CurlNoiseForce.Curl Noise Cone Mask Angle 45.0 
+Constants.Fountain.CurlNoiseForce.Curl Noise Cone Mask Falloff Angle 45.0 
+Constants.Fountain.CurlNoiseForce.Noise Frequency 0.8392 
+Constants.Fountain.CurlNoiseForce.Noise Strength 22.289438 
+Constants.Fountain.CurlNoiseForce.Pan Noise Field 1.0 1.0 1.0 
+Constants.Fountain.CurlNoiseForce.Random Seed 0.0 
+Constants.Fountain.CurlNoiseForce.Randomization Vector 0.65 0.125 0.37 
+Constants.Fountain.Drag.Drag 0.0 
+Constants.Fountain.Drag.Rotational Drag 1.0 
+Constants.Fountain.FloatFromCurve.Scale Curve 1.0 
+Constants.Fountain.GravityForce.Gravity 0.0 0.0 -85.634041 
+Constants.Fountain.ScaleColor.Scale RGB 1.0 1.0 1.0 
+Constants.Fountain.ScaleColor.Scale RGBA 1.0 1.0 1.0 1.0 
+Constants.Fountain.ScaleVelocity.Velocity Scale 1.0 1.0 1.0 
+Constants.Fountain.SolveForcesAndVelocity.Acceleration Limit 9999.0 
+Constants.Fountain.SolveForcesAndVelocity.Manually Enable Rotational Solver 0.0 
+Constants.Fountain.SolveForcesAndVelocity.Mesh Orientation 0.0 0.0 0.0 1.0 
+Constants.Fountain.SolveForcesAndVelocity.Rotational Force 0.0 0.0 0.0 
+Constants.Fountain.SolveForcesAndVelocity.Rotational Velocity 0.0 0.0 0.0 
+Constants.Fountain.SolveForcesAndVelocity.Speed Limit 1000.0 particles_mat
+BP_StairAcoustics2 <Struct 'Vector' (0x00000225BC1EA180) {x: -5060.000000, y: 5525.000000, z: 4910.000000}> <Object '/Game/audio/Service/SC_Duct.SC_Duct' (0x000002260CBE8C00) Class 'SoundCue'>
+BP_StairAcoustics1 <Struct 'Vector' (0x00000225BC1EA180) {x: 3850.000000, y: 5525.000000, z: 927.000000}> <Object '/Game/audio/Service/SC_Duct.SC_Duct' (0x000002260CBE8C00) Class 'SoundCue'>
+BP_MegastructureMaintenanceNode1 <Struct 'Vector' (0x00000225BC1C13C0) {x: 9250.000000, y: 5732.000000, z: 856.000000}> None
+Concrete 0.6399999856948853 ATT_Foot
+Steel 0.6399999856948853 ATT_Foot
+Duct 10000.0 ATT_Stair
+Relay 0.6399999856948853 ATT_Relay
+actor count 219

@@ -1,0 +1,142 @@
+Fountain enabled=1 gpu=0 boundsMode=0 limit=0 
+Constants.Fountain.AddVelocity.Additional Yaw / Pitch / Roll 0.0 0.0 0.0 
+Constants.Fountain.AddVelocity.Cone Angle 32.0 
+Constants.Fountain.AddVelocity.Cone Axis 0.0 0.0 1.0 
+Constants.Fountain.AddVelocity.Distribution Along Cone Axis 0.25 
+Constants.Fountain.AddVelocity.Inner Cone Angle 0.0 
+Constants.Fountain.AddVelocity.Random Seed 0.0 
+Constants.Fountain.AddVelocity.Rotation Angle 0.0 
+Constants.Fountain.AddVelocity.Rotation Axis 1.0 0.0 0.0 
+Constants.Fountain.AddVelocity.Rotation Matrix 1.0 0.0 0.0 0.0 
+Constants.Fountain.AddVelocity.Rotation Quaternion 0.0 0.0 0.0 1.0 
+Constants.Fountain.AddVelocity.Speed Falloff From Cone Axis 0.5 
+Constants.Fountain.AddVelocity.Velocity 1.5 0.2 -0.75 
+Constants.Fountain.AddVelocity.Velocity Speed Scale 1.0 
+Constants.Fountain.AddVelocity.Yaw / Pitch / Roll 0.0 0.0 0.0 
+Constants.Fountain.CurlNoiseForce.Bias Noise Field 0.0 0.0 0.0 
+Constants.Fountain.CurlNoiseForce.Curl Noise Cone Mask Angle 45.0 
+Constants.Fountain.CurlNoiseForce.Curl Noise Cone Mask Falloff Angle 45.0 
+Constants.Fountain.CurlNoiseForce.Noise Frequency 0.031 
+Constants.Fountain.CurlNoiseForce.Noise Strength 4.5 
+Constants.Fountain.CurlNoiseForce.Pan Noise Field 1.0 1.0 1.0 
+Constants.Fountain.CurlNoiseForce.Random Seed 0.0 
+Constants.Fountain.CurlNoiseForce.Randomization Vector 0.65 0.125 0.37 
+Constants.Fountain.Drag.Drag 0.64 
+Constants.Fountain.Drag.Rotational Drag 1.0 
+Constants.Fountain.FloatFromCurve.Scale Curve 1.0 
+Constants.Fountain.GravityForce.Gravity 0.0 0.0 -0.85 
+Constants.Fountain.InitializeParticle.Color 0.853125 0.784269 0.558975 1.0 
+Constants.Fountain.InitializeParticle.Lifetime Max 21.0 
+Constants.Fountain.InitializeParticle.Lifetime Min 12.0 
+Constants.Fountain.InitializeParticle.Mass Max 1.25 
+Constants.Fountain.InitializeParticle.Mass Min 0.75 
+Constants.Fountain.InitializeParticle.Position 0.0 0.0 0.0 
+Constants.Fountain.InitializeParticle.Position Offset 0.0 0.0 0.0 
+Constants.Fountain.InitializeParticle.Ribbon Width 5.0 
+Constants.Fountain.InitializeParticle.Sprite Rotation Angle Max 360.0 
+Constants.Fountain.InitializeParticle.Sprite Rotation Angle Min 0.0 
+Constants.Fountain.InitializeParticle.Sprite Size 2.0 2.0 
+Constants.Fountain.InitializeParticle.Sprite Size Max 0.5 0.5 
+Constants.Fountain.InitializeParticle.Sprite Size Min 0.2 0.2 
+Constants.Fountain.InitializeParticle.Uniform Sprite Size Max 0.82 
+Constants.Fountain.InitializeParticle.Uniform Sprite Size Min 0.24 
+Constants.Fountain.RandomRangeFloat.Maximum 10.0 
+Constants.Fountain.RandomRangeFloat.Minimum 0.0 
+Constants.Fountain.RandomRangeFloat.Random Seed 0.0 
+Constants.Fountain.ScaleColor.Scale RGB 1.0 1.0 1.0 
+Constants.Fountain.ScaleColor.Scale RGBA 1.0 1.0 1.0 1.0 
+Constants.Fountain.ScaleVelocity.Velocity Scale 1.0 1.0 1.0 
+Constants.Fountain.ShapeLocation.Additional Yaw / Pitch / Roll 0.0 0.0 0.0 
+Constants.Fountain.ShapeLocation.Apply Owner Scale 0.0 0.0 0.0 
+Constants.Fountain.ShapeLocation.Hemisphere Distribution 1.0 1.0 
+Constants.Fountain.ShapeLocation.Non Uniform Scale 1.0 1.0 1.0 
+Constants.Fountain.ShapeLocation.Random Seed 0.0 
+Constants.Fountain.ShapeLocation.Rotation Angle 0.0 
+Constants.Fountain.ShapeLocation.Rotation Axis 1.0 0.0 0.0 
+Constants.Fountain.ShapeLocation.Rotation Matrix 1.0 0.0 0.0 0.0 
+Constants.Fountain.ShapeLocation.Rotation Quaternion 0.0 0.0 0.0 1.0 
+Constants.Fountain.ShapeLocation.Spawn Group Mask 0.0 
+Constants.Fountain.ShapeLocation.Sphere Radius 4.392293 
+Constants.Fountain.ShapeLocation.Sphere Surface Distribution 0.0 
+Constants.Fountain.ShapeLocation.Yaw / Pitch / Roll 0.0 0.0 0.0 
+Constants.Fountain.ShapeLocation001.Additional Yaw / Pitch / Roll 0.0 0.0 0.0 
+Constants.Fountain.ShapeLocation001.Apply Owner Scale 0.0 0.0 0.0 
+Constants.Fountain.ShapeLocation001.Box Midpoint 0.5 0.5 0.5 
+Constants.Fountain.ShapeLocation001.Box Size 9000.0 2060.0 2000.0 
+Constants.Fountain.ShapeLocation001.Hemisphere Distribution 1.0 1.0 
+Constants.Fountain.ShapeLocation001.Non Uniform Scale 1.0 1.0 1.0 
+Constants.Fountain.ShapeLocation001.Random Seed 0.0 
+Constants.Fountain.ShapeLocation001.Rotation Angle 0.0 
+Constants.Fountain.ShapeLocation001.Rotation Axis 1.0 0.0 0.0 
+Constants.Fountain.ShapeLocation001.Rotation Matrix 1.0 0.0 0.0 0.0 
+Constants.Fountain.ShapeLocation001.Rotation Quaternion 0.0 0.0 0.0 1.0 
+Constants.Fountain.ShapeLocation001.Spawn Group Mask 0.0 
+Constants.Fountain.ShapeLocation001.Sphere Radius 100.0 
+Constants.Fountain.ShapeLocation001.Sphere Surface Distribution 0.0 
+Constants.Fountain.ShapeLocation001.Surface Only Band Thickness 0.0 
+Constants.Fountain.ShapeLocation001.Yaw / Pitch / Roll 0.0 0.0 0.0 
+Constants.Fountain.SolveForcesAndVelocity.Acceleration Limit 9999.0 
+Constants.Fountain.SolveForcesAndVelocity.Manually Enable Rotational Solver 0.0 
+Constants.Fountain.SolveForcesAndVelocity.Mesh Orientation 0.0 0.0 0.0 1.0 
+Constants.Fountain.SolveForcesAndVelocity.Rotational Force 0.0 0.0 0.0 
+Constants.Fountain.SolveForcesAndVelocity.Rotational Velocity 0.0 0.0 0.0 
+Constants.Fountain.SolveForcesAndVelocity.Speed Limit 1000.0 
+Constants.Fountain.CurlNoiseForce.Bias Noise Field 0.0 0.0 0.0 
+Constants.Fountain.CurlNoiseForce.Curl Noise Cone Mask Angle 45.0 
+Constants.Fountain.CurlNoiseForce.Curl Noise Cone Mask Falloff Angle 45.0 
+Constants.Fountain.CurlNoiseForce.Noise Frequency 0.031 
+Constants.Fountain.CurlNoiseForce.Noise Strength 4.5 
+Constants.Fountain.CurlNoiseForce.Pan Noise Field 1.0 1.0 1.0 
+Constants.Fountain.CurlNoiseForce.Random Seed 0.0 
+Constants.Fountain.CurlNoiseForce.Randomization Vector 0.65 0.125 0.37 
+Constants.Fountain.Drag.Drag 0.64 
+Constants.Fountain.Drag.Rotational Drag 1.0 
+Constants.Fountain.FloatFromCurve.Scale Curve 1.0 
+Constants.Fountain.GravityForce.Gravity 0.0 0.0 -0.85 
+Constants.Fountain.ScaleColor.Scale RGB 1.0 1.0 1.0 
+Constants.Fountain.ScaleColor.Scale RGBA 1.0 1.0 1.0 1.0 
+Constants.Fountain.ScaleVelocity.Velocity Scale 1.0 1.0 1.0 
+Constants.Fountain.SolveForcesAndVelocity.Acceleration Limit 9999.0 
+Constants.Fountain.SolveForcesAndVelocity.Manually Enable Rotational Solver 0.0 
+Constants.Fountain.SolveForcesAndVelocity.Mesh Orientation 0.0 0.0 0.0 1.0 
+Constants.Fountain.SolveForcesAndVelocity.Rotational Force 0.0 0.0 0.0 
+Constants.Fountain.SolveForcesAndVelocity.Rotational Velocity 0.0 0.0 0.0 
+Constants.Fountain.SolveForcesAndVelocity.Speed Limit 1000.0 
+Constants.Fountain.EmitterState.Loop Delay 0.0 
+Constants.Fountain.EmitterState.Loop Duration 2.0 
+Constants.Fountain.EmitterState.MaxDistance 5000.0 
+Constants.Fountain.EmitterState.MinDistance 0.0 
+Constants.Fountain.SpawnRate.Spawn Probability 1.0 
+Constants.Fountain.SpawnRate.SpawnGroup 0.0 
+Constants.Fountain.SpawnRate.SpawnRate 62.0 
+Constants.Fountain.EmitterState.Loop Delay 0.0 
+Constants.Fountain.EmitterState.Loop Duration 2.0 
+Constants.Fountain.EmitterState.MaxDistance 5000.0 
+Constants.Fountain.EmitterState.MinDistance 0.0 
+Constants.Fountain.SpawnRate.Spawn Probability 1.0 
+Constants.Fountain.SpawnRate.SpawnGroup 0.0 
+Constants.Fountain.SpawnRate.SpawnRate 62.0 particles_mat
+BP_StairAcoustics2 <Struct 'Vector' (0x000001C103D4A220) {x: -5060.000000, y: 5525.000000, z: 4910.000000}> <Object '/Game/audio/Service/SC_Duct.SC_Duct' (0x000001C11AB78500) Class 'SoundCue'>
+BP_StairAcoustics1 <Struct 'Vector' (0x000001C103D4A220) {x: 3850.000000, y: 5525.000000, z: 927.000000}> <Object '/Game/audio/Service/SC_Duct.SC_Duct' (0x000001C11AB78500) Class 'SoundCue'>
+BP_MegastructureMaintenanceNode1 <Struct 'Vector' (0x000001C103D213C0) {x: 9250.000000, y: 5732.000000, z: 856.000000}> None
+Concrete 0.6399999856948853 ATT_Foot
+Steel 0.6399999856948853 ATT_Foot
+Duct 10000.0 ATT_Stair
+Relay 0.6399999856948853 ATT_Relay
+actor count 221
+Counter({'original': 183, 'same mesh scale and profile': 169, 'new': 38})
+M_Master_Concrete 47 ['MaterialExpressionStaticSwitchParameter_1', 'MaterialExpressionLinearInterpolate_3', 'MaterialExpressionMultiply_6', 'MaterialExpressionMultiply_7', 'MaterialExpressionMultiply_5', 'MaterialExpressionStaticSwitchParameter_2']
+M_Master_DamagedSurface 47 ['MaterialExpressionStaticSwitchParameter_1', 'MaterialExpressionLinearInterpolate_3', 'MaterialExpressionMultiply_6', 'MaterialExpressionMultiply_7', 'MaterialExpressionMultiply_5', 'MaterialExpressionStaticSwitchParameter_2']
+M_Master_Metal 47 ['MaterialExpressionStaticSwitchParameter_1', 'MaterialExpressionLinearInterpolate_3', 'MaterialExpressionMultiply_6', 'MaterialExpressionMultiply_7', 'MaterialExpressionMultiply_5', 'MaterialExpressionStaticSwitchParameter_2']
+Concrete 0.8199999928474426 0.07999999821186066 <FrictionCombineMode.AVERAGE: 0> <FrictionCombineMode.MIN: 1>
+Steel 0.5099999904632568 0.18000000715255737 <FrictionCombineMode.AVERAGE: 0> <FrictionCombineMode.MIN: 1>
+Foot True <AttenuationDistanceModel.LOGARITHMIC: 1> True False
+Stair True <AttenuationDistanceModel.LOGARITHMIC: 1> True True
+Relay True <AttenuationDistanceModel.LOGARITHMIC: 1> True True
+/Game/FirstPerson/Blueprints/BP_FirstPersonCameraManager.BP_FirstPersonCameraManager <Object '/Game/FirstPerson/Blueprints/BP_FirstPersonCameraManager.BP_FirstPersonCameraManager_C' (0x000001C10D630000) Class 'BlueprintGeneratedClass'>
+/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter.BP_FirstPersonCharacter <Object '/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter.BP_FirstPersonCharacter_C' (0x000001C115AEBD00) Class 'BlueprintGeneratedClass'>
+/Game/FirstPerson/Blueprints/BP_FirstPersonGameMode.BP_FirstPersonGameMode <Object '/Game/FirstPerson/Blueprints/BP_FirstPersonGameMode.BP_FirstPersonGameMode_C' (0x000001C0E9841500) Class 'BlueprintGeneratedClass'>
+/Game/FirstPerson/Blueprints/BP_FirstPersonPlayerController.BP_FirstPersonPlayerController <Object '/Game/FirstPerson/Blueprints/BP_FirstPersonPlayerController.BP_FirstPersonPlayerController_C' (0x000001C115AE9300) Class 'BlueprintGeneratedClass'>
+/Game/FirstPerson/Blueprints/BP_MegastructureMaintenanceNode.BP_MegastructureMaintenanceNode <Object '/Game/FirstPerson/Blueprints/BP_MegastructureMaintenanceNode.BP_MegastructureMaintenanceNode_C' (0x000001C11AB7B600) Class 'BlueprintGeneratedClass'>
+/Game/FirstPerson/Blueprints/BP_StairAcoustics.BP_StairAcoustics <Object '/Game/FirstPerson/Blueprints/BP_StairAcoustics.BP_StairAcoustics_C' (0x000001C11A33F500) Class 'BlueprintGeneratedClass'>
+DONE
