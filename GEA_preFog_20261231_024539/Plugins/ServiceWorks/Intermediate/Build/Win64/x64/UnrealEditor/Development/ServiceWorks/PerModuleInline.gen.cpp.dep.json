@@ -1,0 +1,14 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\cyeda\\onedrive\\documents\\gea_fp_2\\geafp\\plugins\\serviceworks\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\serviceworks\\permoduleinline.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\cyeda\\onedrive\\documents\\gea_fp_2\\geafp\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\cyeda\\onedrive\\documents\\gea_fp_2\\geafp\\plugins\\serviceworks\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\serviceworks\\definitions.serviceworks.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\core\\public\\hal\\permoduleinline.inl"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

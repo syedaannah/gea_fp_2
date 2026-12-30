@@ -1,0 +1,15 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-ServiceWorks.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"C:/Users/cyeda/OneDrive/Documents/gea_fp_2/GEAfp/Intermediate/Build/Win64/x64/UnrealEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.h.obj"
+"C:/Users/cyeda/OneDrive/Documents/gea_fp_2/GEAfp/Plugins/ServiceWorks/Intermediate/Build/Win64/x64/UnrealEditor/Development/ServiceWorks/ServiceNode.cpp.obj"
+"C:/Users/cyeda/OneDrive/Documents/gea_fp_2/GEAfp/Plugins/ServiceWorks/Intermediate/Build/Win64/x64/UnrealEditor/Development/ServiceWorks/PerModuleInline.gen.cpp.obj"
+"C:/Users/cyeda/OneDrive/Documents/gea_fp_2/GEAfp/Plugins/ServiceWorks/Intermediate/Build/Win64/x64/UnrealEditor/Development/ServiceWorks/ServiceNode.gen.cpp.obj"
+"C:/Users/cyeda/OneDrive/Documents/gea_fp_2/GEAfp/Plugins/ServiceWorks/Intermediate/Build/Win64/x64/UnrealEditor/Development/ServiceWorks/ServiceWorks.init.gen.cpp.obj"
+"C:/Users/cyeda/OneDrive/Documents/gea_fp_2/GEAfp/Plugins/ServiceWorks/Intermediate/Build/Win64/x64/UnrealEditor/Development/ServiceWorks/Default.rc2.res"
+/OUT:"C:/Users/cyeda/OneDrive/Documents/gea_fp_2/GEAfp/Plugins/ServiceWorks/Intermediate/Build/Win64/x64/UnrealEditor/Development/ServiceWorks/UnrealEditor-ServiceWorks.lib"
