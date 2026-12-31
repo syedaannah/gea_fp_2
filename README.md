@@ -29,3 +29,38 @@ and sound locations
 | Staircase Audio    | Overlap detection and ambient sound fading                         | BP_StairAcoustics |
 | Physics            | Friction, restitution, relay impulse and collision events          | Content/Physics/ |
 | Lighting           | Rect Lights, Exponential Height Fog and Post Process Volume        | World Outliner |
+
+
+### Blueprints to open
+
+Located in Content/FirstPerson/Blueprints/:
+
+- BP_MegastructureMaintenanceNode — interactive control panel.
+- BP_StairAcoustics — staircase sound triggers.
+- BP_FirstPersonCharacter — existing player movement.
+- BP_FirstPersonGameMode — existing gameplay configuration.
+
+### C++ functions to understand
+
+Open Plugins/ServiceWorks/Source/ServiceWorks/ServiceNode.cpp:
+
+| Function | Purpose |
+|---|---|
+| BeginPlay() | Creates the DMI and initializes the Timeline |
+| TogglePanel() | Handles E interaction and physics impulse |
+| SetGlow() | Updates emissive intensity and colour |
+| SampleSteps() | Detects movement and selects surface-specific footsteps |
+| Contact() | Handles physical impact sounds |
+| NotifyActorBeginOverlap() | Detects player proximity |
+| NotifyActorEndOverlap() | Detects the player leaving |
+
+### Optimization demonstration
+
+Enter these commands in the Unreal console:
+
+stat fps
+stat unit
+stat niagara
+stat gpu
+
+>> Shader Complexity and Quad Overdraw under View Mode → Optimization Viewmodes
