@@ -18,3 +18,14 @@ and sound locations
 - Footsteps and interaction audio logic — Plugins/ServiceWorks/Source/ServiceWorks/ServiceNode.cpp
 - Original WAV files — SourceArt/Service/
 
+
+| Feature | What to demonstrate | Location |
+|------------------|----------------------------------------------------------------|------------------------------|
+| Master Materials   | PBR inputs, texture tiling, static switches, masks and Lerp       | Content/materials/Service/ |
+| Material Instances | Editable concrete, damaged concrete, metal and rust parameters    | Content/materials/Service/ |
+| Dynamic Material   | Approach the maintenance panel and press E to activate/deactivate | BP_MegastructureMaintenanceNode |
+| Niagara            | Glowing fireflies, Curl Noise, gravity, spawn rate and lifetime    | Content/particles/NS_GlowingDust |
+| Audio              | Footsteps, random sound variations, spatialization and attenuation | Content/audio/Service/ |
+| Staircase Audio    | Overlap detection and ambient sound fading                         | BP_StairAcoustics |
+| Physics            | Friction, restitution, relay impulse and collision events          | Content/Physics/ |
+| Lighting           | Rect Lights, Exponential Height Fog and Post Process Volume        | World Outliner |
