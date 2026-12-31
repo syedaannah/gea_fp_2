@@ -1,6 +1,5 @@
 # gea_fp_2
 
-file locations:
 File locations:
 
 - Master material — Content/materials/Service/M_Master_Metal.uasset
